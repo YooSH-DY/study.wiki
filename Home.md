@@ -34,4 +34,4 @@ Study Wiki!
 
 [테스트용] https://github.com/YooSH-DY/gite_mac.git
 
-[생성되지 않은 링크] https://github.com/YooSH-DY/Goo.git
+[생성되지 않은 링크] https://github.com/YooSH-DY/Goo
